@@ -30,17 +30,5 @@ src/
 - Clicking a task toggles its `completed` boolean
 - "Clear Completed" filters out tasks where `completed === true`
 
-## Getting started
 
-```bash
-npm install
-npm start
-```
 
-## Deploy
-
-Update `homepage` in `package.json` with your GitHub username, then:
-
-```bash
-npm run deploy
-```

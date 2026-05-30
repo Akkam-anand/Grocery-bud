@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Grocery-bud/static/css/main.2e3ac1e2.css",
+    "main.js": "/Grocery-bud/static/js/main.d3725561.js",
+    "index.html": "/Grocery-bud/index.html",
+    "main.2e3ac1e2.css.map": "/Grocery-bud/static/css/main.2e3ac1e2.css.map",
+    "main.d3725561.js.map": "/Grocery-bud/static/js/main.d3725561.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2e3ac1e2.css",
+    "static/js/main.d3725561.js"
+  ]
+}
